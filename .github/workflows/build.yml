@@ -21,7 +21,7 @@ jobs:
 
       - run: python3 translate.py
       - name: Assemble debug APKs
-        run: ./gradlew assembleDebug --no-daemon
+        run: bash gradlew assembleDebug --no-daemon
 
       # Retained for a limited window so a pull request can be tested on a
       # device without waiting for a tagged release.
