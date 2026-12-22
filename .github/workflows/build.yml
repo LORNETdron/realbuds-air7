@@ -19,6 +19,7 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      - run: python3 translate.py
       - name: Assemble debug APKs
         run: ./gradlew assembleDebug --no-daemon
 
